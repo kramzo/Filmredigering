@@ -4,10 +4,10 @@
 }
 
 body {
-  background-color: #2d2e38;
+  background-color: #212229;
   margin: 0;
   padding: 0;
-  color: #ffef96;
+  color: #ffea8e;
   font-size: 1rem;
   line-height: 1.5;
 }
@@ -16,7 +16,18 @@ h1,
 h2 {
   font-family: "Cinzel", Georgia, serif;
   font-weight: 700;
+}
+
+header h1 {
   font-size: 2rem;
+  text-align: center;
+  background: linear-gradient(90deg, #ffd782, #ffcb5b, #cc8d46);
+  background-clip: text;
+  color: transparent;
+}
+
+main h2 {
+  font-size: 1.5rem;
 }
 
 header {
@@ -25,11 +36,11 @@ header {
   align-items: center;
   padding: 4rem;
   width: 100%;
-background-color: #141517;
-background-image: url("images/header-40k.webp");
-background-size: cover;
-background-position: 20% center;
-background-repeat: no-repeat;
+  background-color: #141517;
+  background-image: url("images/header-40k.webp");
+  background-size: cover;
+  background-position: 20% center;
+  background-repeat: no-repeat;
 }
 
 a {
@@ -45,19 +56,23 @@ ul {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  color: #ffef95;
+  color: #ffed86;
   text-decoration: none;
   list-style: none;
 }
 
+nav ul {
+  padding: 0;
+}
+
 nav a {
+  display: block;
+  text-align: center;
   font-family: "Cinzel", Georgia, serif;
-  font-weight: 400;
-  display: inline-block;
-  padding: 0.75rem 1rem;
-  background-color: #1c1d22;
-  color: #e6dda9;
-  border: 1px solid #e6dda9;
+  font-weight: 600;
+  background-color: #2b2d35;
+  color: #ffea8e;
+  border: 1px solid #ffea8e;
   border-radius: 0.4rem;
   text-decoration: none;
   position: relative;
@@ -126,12 +141,13 @@ footer {
   flex-direction: column;
   align-items: center;
   background-color: #111114;
-  color: #c9c487;
+  color: #dfd787;
   padding: 2rem;
 }
 
 footer a {
-  display: inline;
+  display: block;
+  align-items: center;
   padding: 0;
   border: none;
   background: none;
