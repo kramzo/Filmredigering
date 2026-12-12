@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Videobakgrund</title>
+  </head>
+  <body class="videohero">
+    <div class="videohero__innehall">
+      <header>
+        <h1>Modul 3</h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">FILMA &amp; REDIGERA</a></li>
+            <li><a href="videobakgrund.html">VIDEOREDIGERING</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <video
+          class="videohero__film"
+          autoplay
+          muted
+          loop
+          playsinline
+          aria-hidden="true"
+        >
+          <source src="media/videobakgrund2.mp4" type="video/mp4" />
+        </video>
+
+        <section>
+          <h2>Om videobakgrunden</h2>
+          <p>
+            Bakgrunden visar tre klipp från min inspelning av Valdemars
+            Warhammer-hobby. Jag valde klippen eftersom de passar temat för
+            webbplatsen. Videon spelas i en loop och mellan klippen tonas bilden
+            ut till en svart bakgrund.
+          </p>
+
+          <h2>Teknik och optimering</h2>
+          <p>
+            Jag provade först object-fit: contain på mobilen för att visa hela
+            klippet. Då blev videon en liten ruta mitt på sidan. Jag valde
+            därför cover, som fyller hela main utan att dra ut bilden. Jag
+            använder mig också av z-index för att videon ska placeras bakom
+            texten. Nackdelen är att kanterna beskärs på stående skärmar, men
+            jag tyckte att det fungerade bättre som bakgrund. Jag sänkte videons
+            opacitet så att den grålila bakgrundsfärgen syns igenom och texten
+            blir lättare att läsa. Videon startar automatiskt och spelas i en
+            loop.
+          </p>
+          <p>
+            Jag exporterade videon som MP4 med H.264, utan ljud från OpenShot.
+            Efter komprimeringen blev filen cirka 6,3 MB, från originalet på
+            16,b MB. Trots att filen blev mindre går det fortfarande att se vad
+            som händer i klippen. Jag tyckte därför att kvaliteten räckte för en
+            bakgrund där texten ska vara i fokus.
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <h4>Webbutveckling, MIUN</h4>
+        <p>
+  Headerbild: <a href="https://unsplash.com/photos/NfYL1-w1DD0">Foto av Samuel Fortin på Unsplash</a>.
+</p>
+      </footer>
+    </div>
+  </body>
+</html>
